@@ -1,0 +1,984 @@
+{
+  "session_info": {
+    "start_time": "2025-05-23T14:27:16.433835",
+    "end_time": "2025-05-23T14:38:58.992476",
+    "duration": "0:11:42.558641",
+    "total_faces_in_db": 161,
+    "new_faces_this_session": 161,
+    "total_detections": 1709,
+    "repeat_detections": 675
+  },
+  "face_details": {
+    "person_0001_20250523_142718": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:27:18.039749",
+      "last_seen": "2025-05-23T14:27:21.471556",
+      "most_common_age": "36_55"
+    },
+    "person_0002_20250523_142718": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:27:18.129732",
+      "last_seen": "2025-05-23T14:27:53.509354",
+      "most_common_age": "36_55"
+    },
+    "person_0003_20250523_142720": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:27:20.192976",
+      "last_seen": "2025-05-23T14:27:34.223261",
+      "most_common_age": "0_18"
+    },
+    "person_0004_20250523_142722": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:27:22.084708",
+      "last_seen": "2025-05-23T14:27:26.841493",
+      "most_common_age": "0_18"
+    },
+    "person_0005_20250523_142723": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:27:23.029118",
+      "last_seen": "2025-05-23T14:27:31.056244",
+      "most_common_age": "36_55"
+    },
+    "person_0006_20250523_142724": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:27:24.249547",
+      "last_seen": "2025-05-23T14:27:24.249547",
+      "most_common_age": "Unknown"
+    },
+    "person_0007_20250523_142725": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:27:25.496875",
+      "last_seen": "2025-05-23T14:27:27.889963",
+      "most_common_age": "0_18"
+    },
+    "person_0008_20250523_142728": {
+      "detection_count": 4,
+      "first_seen": "2025-05-23T14:27:28.827262",
+      "last_seen": "2025-05-23T14:27:39.875898",
+      "most_common_age": "25_35"
+    },
+    "person_0009_20250523_142731": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:27:31.097322",
+      "last_seen": "2025-05-23T14:27:36.375440",
+      "most_common_age": "0_18"
+    },
+    "person_0010_20250523_142732": {
+      "detection_count": 4,
+      "first_seen": "2025-05-23T14:27:32.478259",
+      "last_seen": "2025-05-23T14:27:38.189758",
+      "most_common_age": "36_55"
+    },
+    "person_0011_20250523_142736": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:27:36.433536",
+      "last_seen": "2025-05-23T14:27:40.014736",
+      "most_common_age": "36_55"
+    },
+    "person_0012_20250523_142738": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:27:38.260742",
+      "last_seen": "2025-05-23T14:27:39.954237",
+      "most_common_age": "36_55"
+    },
+    "person_0013_20250523_142741": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:27:41.754559",
+      "last_seen": "2025-05-23T14:28:11.766223",
+      "most_common_age": "0_18"
+    },
+    "person_0014_20250523_142743": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:27:43.663920",
+      "last_seen": "2025-05-23T14:27:51.007309",
+      "most_common_age": "0_18"
+    },
+    "person_0015_20250523_142745": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:27:45.437927",
+      "last_seen": "2025-05-23T14:27:48.317503",
+      "most_common_age": "0_18"
+    },
+    "person_0016_20250523_142747": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:27:47.191654",
+      "last_seen": "2025-05-23T14:27:47.191654",
+      "most_common_age": "Unknown"
+    },
+    "person_0017_20250523_142748": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:27:48.361492",
+      "last_seen": "2025-05-23T14:27:51.065192",
+      "most_common_age": "36_55"
+    },
+    "person_0018_20250523_142749": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:27:49.687400",
+      "last_seen": "2025-05-23T14:28:20.529754",
+      "most_common_age": "0_18"
+    },
+    "person_0019_20250523_142752": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:27:52.457712",
+      "last_seen": "2025-05-23T14:27:52.457712",
+      "most_common_age": "Unknown"
+    },
+    "person_0020_20250523_142755": {
+      "detection_count": 12,
+      "first_seen": "2025-05-23T14:27:55.212409",
+      "last_seen": "2025-05-23T14:28:23.017122",
+      "most_common_age": "0_18"
+    },
+    "person_0021_20250523_142756": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:27:56.813394",
+      "last_seen": "2025-05-23T14:27:58.752364",
+      "most_common_age": "25_35"
+    },
+    "person_0022_20250523_142758": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:27:58.812710",
+      "last_seen": "2025-05-23T14:27:58.812710",
+      "most_common_age": "Unknown"
+    },
+    "person_0023_20250523_142801": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:28:01.093486",
+      "last_seen": "2025-05-23T14:28:05.356806",
+      "most_common_age": "0_18"
+    },
+    "person_0024_20250523_142802": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:28:02.725489",
+      "last_seen": "2025-05-23T14:28:02.725489",
+      "most_common_age": "Unknown"
+    },
+    "person_0025_20250523_142805": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:28:05.401178",
+      "last_seen": "2025-05-23T14:28:05.401178",
+      "most_common_age": "Unknown"
+    },
+    "person_0026_20250523_142807": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:28:07.589032",
+      "last_seen": "2025-05-23T14:28:09.437930",
+      "most_common_age": "0_18"
+    },
+    "person_0027_20250523_142809": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:28:09.478331",
+      "last_seen": "2025-05-23T14:28:09.478331",
+      "most_common_age": "Unknown"
+    },
+    "person_0028_20250523_142811": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:28:11.833499",
+      "last_seen": "2025-05-23T14:28:20.594326",
+      "most_common_age": "0_18"
+    },
+    "person_0029_20250523_142813": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:28:13.737475",
+      "last_seen": "2025-05-23T14:28:35.875440",
+      "most_common_age": "0_18"
+    },
+    "person_0030_20250523_142816": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:28:16.035414",
+      "last_seen": "2025-05-23T14:28:20.643174",
+      "most_common_age": "0_18"
+    },
+    "person_0031_20250523_142818": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:28:18.495829",
+      "last_seen": "2025-05-23T14:28:18.495829",
+      "most_common_age": "Unknown"
+    },
+    "person_0032_20250523_142820": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:28:20.694642",
+      "last_seen": "2025-05-23T14:28:20.694642",
+      "most_common_age": "Unknown"
+    },
+    "person_0033_20250523_142823": {
+      "detection_count": 168,
+      "first_seen": "2025-05-23T14:28:23.082249",
+      "last_seen": "2025-05-23T14:38:58.626167",
+      "most_common_age": "0_18"
+    },
+    "person_0034_20250523_142825": {
+      "detection_count": 176,
+      "first_seen": "2025-05-23T14:28:25.241742",
+      "last_seen": "2025-05-23T14:38:58.843639",
+      "most_common_age": "25_35"
+    },
+    "person_0035_20250523_142827": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:28:27.586596",
+      "last_seen": "2025-05-23T14:29:07.088534",
+      "most_common_age": "36_55"
+    },
+    "person_0036_20250523_142829": {
+      "detection_count": 4,
+      "first_seen": "2025-05-23T14:28:29.808953",
+      "last_seen": "2025-05-23T14:29:24.214293",
+      "most_common_age": "0_18"
+    },
+    "person_0037_20250523_142831": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:28:31.912276",
+      "last_seen": "2025-05-23T14:28:35.972368",
+      "most_common_age": "36_55"
+    },
+    "person_0038_20250523_142833": {
+      "detection_count": 4,
+      "first_seen": "2025-05-23T14:28:33.890038",
+      "last_seen": "2025-05-23T14:28:39.388345",
+      "most_common_age": "0_18"
+    },
+    "person_0039_20250523_142836": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:28:36.173237",
+      "last_seen": "2025-05-23T14:31:16.367988",
+      "most_common_age": "36_55"
+    },
+    "person_0040_20250523_142837": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:28:37.834261",
+      "last_seen": "2025-05-23T14:28:39.485374",
+      "most_common_age": "25_35"
+    },
+    "person_0041_20250523_142841": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:28:41.311216",
+      "last_seen": "2025-05-23T14:28:52.176011",
+      "most_common_age": "25_35"
+    },
+    "person_0042_20250523_142843": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:28:43.445233",
+      "last_seen": "2025-05-23T14:28:45.221047",
+      "most_common_age": "36_55"
+    },
+    "person_0043_20250523_142847": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:28:47.262346",
+      "last_seen": "2025-05-23T14:28:49.675488",
+      "most_common_age": "0_18"
+    },
+    "person_0044_20250523_142849": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:28:49.809935",
+      "last_seen": "2025-05-23T14:28:49.809935",
+      "most_common_age": "Unknown"
+    },
+    "person_0045_20250523_142852": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:28:52.209038",
+      "last_seen": "2025-05-23T14:28:52.209038",
+      "most_common_age": "Unknown"
+    },
+    "person_0046_20250523_142854": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:28:54.183626",
+      "last_seen": "2025-05-23T14:28:58.120867",
+      "most_common_age": "0_18"
+    },
+    "person_0047_20250523_142856": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:28:56.144268",
+      "last_seen": "2025-05-23T14:28:58.074049",
+      "most_common_age": "0_18"
+    },
+    "person_0048_20250523_142858": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:28:58.201198",
+      "last_seen": "2025-05-23T14:28:58.201198",
+      "most_common_age": "Unknown"
+    },
+    "person_0049_20250523_142900": {
+      "detection_count": 7,
+      "first_seen": "2025-05-23T14:29:00.459073",
+      "last_seen": "2025-05-23T14:29:29.870082",
+      "most_common_age": "0_18"
+    },
+    "person_0050_20250523_142902": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:29:02.753420",
+      "last_seen": "2025-05-23T14:29:06.998234",
+      "most_common_age": "0_18"
+    },
+    "person_0051_20250523_142904": {
+      "detection_count": 4,
+      "first_seen": "2025-05-23T14:29:04.962473",
+      "last_seen": "2025-05-23T14:30:30.297056",
+      "most_common_age": "36_55"
+    },
+    "person_0052_20250523_142909": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:29:09.556318",
+      "last_seen": "2025-05-23T14:29:09.556318",
+      "most_common_age": "Unknown"
+    },
+    "person_0053_20250523_142911": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:29:11.708364",
+      "last_seen": "2025-05-23T14:29:16.279980",
+      "most_common_age": "25_35"
+    },
+    "person_0054_20250523_142913": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:29:13.649939",
+      "last_seen": "2025-05-23T14:29:35.307084",
+      "most_common_age": "25_35"
+    },
+    "person_0055_20250523_142916": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:29:16.344658",
+      "last_seen": "2025-05-23T14:29:18.995079",
+      "most_common_age": "25_35"
+    },
+    "person_0056_20250523_142919": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:29:19.064935",
+      "last_seen": "2025-05-23T14:29:24.362212",
+      "most_common_age": "25_35"
+    },
+    "person_0057_20250523_142922": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:29:22.009271",
+      "last_seen": "2025-05-23T14:29:22.009271",
+      "most_common_age": "Unknown"
+    },
+    "person_0058_20250523_142924": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:29:24.404017",
+      "last_seen": "2025-05-23T14:29:29.940693",
+      "most_common_age": "0_18"
+    },
+    "person_0059_20250523_142927": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:29:27.005644",
+      "last_seen": "2025-05-23T14:29:29.817817",
+      "most_common_age": "25_35"
+    },
+    "person_0060_20250523_142930": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:29:30.010889",
+      "last_seen": "2025-05-23T14:29:30.010889",
+      "most_common_age": "Unknown"
+    },
+    "person_0061_20250523_142932": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:29:32.769448",
+      "last_seen": "2025-05-23T14:29:35.342445",
+      "most_common_age": "0_18"
+    },
+    "person_0062_20250523_142935": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:29:35.455518",
+      "last_seen": "2025-05-23T14:29:46.501968",
+      "most_common_age": "25_35"
+    },
+    "person_0063_20250523_142938": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:29:38.028557",
+      "last_seen": "2025-05-23T14:29:49.261381",
+      "most_common_age": "25_35"
+    },
+    "person_0064_20250523_142940": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:29:40.617950",
+      "last_seen": "2025-05-23T14:29:46.439213",
+      "most_common_age": "25_35"
+    },
+    "person_0065_20250523_142943": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:29:43.765935",
+      "last_seen": "2025-05-23T14:29:46.613343",
+      "most_common_age": "36_55"
+    },
+    "person_0066_20250523_142949": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:29:49.371491",
+      "last_seen": "2025-05-23T14:29:59.404386",
+      "most_common_age": "0_18"
+    },
+    "person_0067_20250523_142952": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:29:52.085930",
+      "last_seen": "2025-05-23T14:29:59.473937",
+      "most_common_age": "25_35"
+    },
+    "person_0068_20250523_142954": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:29:54.727897",
+      "last_seen": "2025-05-23T14:29:54.727897",
+      "most_common_age": "Unknown"
+    },
+    "person_0069_20250523_142957": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:29:57.126800",
+      "last_seen": "2025-05-23T14:29:59.505733",
+      "most_common_age": "36_55"
+    },
+    "person_0070_20250523_142959": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:29:59.551076",
+      "last_seen": "2025-05-23T14:30:09.092585",
+      "most_common_age": "36_55"
+    },
+    "person_0071_20250523_143001": {
+      "detection_count": 4,
+      "first_seen": "2025-05-23T14:30:01.881261",
+      "last_seen": "2025-05-23T14:30:11.937660",
+      "most_common_age": "0_18"
+    },
+    "person_0072_20250523_143004": {
+      "detection_count": 6,
+      "first_seen": "2025-05-23T14:30:04.217484",
+      "last_seen": "2025-05-23T14:30:50.446566",
+      "most_common_age": "25_35"
+    },
+    "person_0073_20250523_143006": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:30:06.580812",
+      "last_seen": "2025-05-23T14:30:12.187225",
+      "most_common_age": "36_55"
+    },
+    "person_0074_20250523_143012": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:30:12.255688",
+      "last_seen": "2025-05-23T14:31:10.550815",
+      "most_common_age": "36_55"
+    },
+    "person_0075_20250523_143015": {
+      "detection_count": 109,
+      "first_seen": "2025-05-23T14:30:15.339610",
+      "last_seen": "2025-05-23T14:38:58.907601",
+      "most_common_age": "0_18"
+    },
+    "person_0076_20250523_143018": {
+      "detection_count": 17,
+      "first_seen": "2025-05-23T14:30:18.331283",
+      "last_seen": "2025-05-23T14:35:51.275772",
+      "most_common_age": "25_35"
+    },
+    "person_0077_20250523_143021": {
+      "detection_count": 4,
+      "first_seen": "2025-05-23T14:30:21.037290",
+      "last_seen": "2025-05-23T14:30:47.008472",
+      "most_common_age": "36_55"
+    },
+    "person_0078_20250523_143024": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:30:24.266958",
+      "last_seen": "2025-05-23T14:30:30.392001",
+      "most_common_age": "0_18"
+    },
+    "person_0079_20250523_143027": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:30:27.255450",
+      "last_seen": "2025-05-23T14:30:27.255450",
+      "most_common_age": "Unknown"
+    },
+    "person_0080_20250523_143030": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:30:30.477143",
+      "last_seen": "2025-05-23T14:30:30.477143",
+      "most_common_age": "Unknown"
+    },
+    "person_0081_20250523_143033": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:30:33.690635",
+      "last_seen": "2025-05-23T14:30:37.081279",
+      "most_common_age": "36_55"
+    },
+    "person_0082_20250523_143037": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:30:37.167609",
+      "last_seen": "2025-05-23T14:30:37.167609",
+      "most_common_age": "Unknown"
+    },
+    "person_0083_20250523_143040": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:30:40.540490",
+      "last_seen": "2025-05-23T14:30:43.801606",
+      "most_common_age": "0_18"
+    },
+    "person_0084_20250523_143043": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:30:43.888453",
+      "last_seen": "2025-05-23T14:30:50.737329",
+      "most_common_age": "36_55"
+    },
+    "person_0085_20250523_143047": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:30:47.156370",
+      "last_seen": "2025-05-23T14:30:50.659433",
+      "most_common_age": "0_18"
+    },
+    "person_0086_20250523_143050": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:30:50.795006",
+      "last_seen": "2025-05-23T14:30:50.795006",
+      "most_common_age": "Unknown"
+    },
+    "person_0087_20250523_143053": {
+      "detection_count": 91,
+      "first_seen": "2025-05-23T14:30:53.696877",
+      "last_seen": "2025-05-23T14:38:58.967062",
+      "most_common_age": "0_18"
+    },
+    "person_0088_20250523_143057": {
+      "detection_count": 85,
+      "first_seen": "2025-05-23T14:30:57.084536",
+      "last_seen": "2025-05-23T14:38:58.203752",
+      "most_common_age": "0_18"
+    },
+    "person_0089_20250523_143100": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:31:00.880664",
+      "last_seen": "2025-05-23T14:31:04.393031",
+      "most_common_age": "0_18"
+    },
+    "person_0090_20250523_143104": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:31:04.479396",
+      "last_seen": "2025-05-23T14:31:04.479396",
+      "most_common_age": "Unknown"
+    },
+    "person_0091_20250523_143107": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:31:07.408454",
+      "last_seen": "2025-05-23T14:31:10.412530",
+      "most_common_age": "0_18"
+    },
+    "person_0092_20250523_143113": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:31:13.504340",
+      "last_seen": "2025-05-23T14:31:16.170430",
+      "most_common_age": "0_18"
+    },
+    "person_0093_20250523_143119": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:31:19.474947",
+      "last_seen": "2025-05-23T14:31:26.189289",
+      "most_common_age": "0_18"
+    },
+    "person_0094_20250523_143123": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:31:23.066772",
+      "last_seen": "2025-05-23T14:31:26.431410",
+      "most_common_age": "36_55"
+    },
+    "person_0095_20250523_143126": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:31:26.521878",
+      "last_seen": "2025-05-23T14:31:26.521878",
+      "most_common_age": "Unknown"
+    },
+    "person_0096_20250523_143129": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:31:29.765750",
+      "last_seen": "2025-05-23T14:31:35.998411",
+      "most_common_age": "25_35"
+    },
+    "person_0097_20250523_143132": {
+      "detection_count": 21,
+      "first_seen": "2025-05-23T14:31:32.508441",
+      "last_seen": "2025-05-23T14:33:23.565536",
+      "most_common_age": "36_55"
+    },
+    "person_0098_20250523_143136": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:31:36.082709",
+      "last_seen": "2025-05-23T14:31:36.082709",
+      "most_common_age": "Unknown"
+    },
+    "person_0099_20250523_143139": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:31:39.237427",
+      "last_seen": "2025-05-23T14:31:45.457523",
+      "most_common_age": "0_18"
+    },
+    "person_0100_20250523_143142": {
+      "detection_count": 4,
+      "first_seen": "2025-05-23T14:31:42.485421",
+      "last_seen": "2025-05-23T14:31:54.732907",
+      "most_common_age": "25_35"
+    },
+    "person_0101_20250523_143145": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:31:45.913123",
+      "last_seen": "2025-05-23T14:31:45.913123",
+      "most_common_age": "Unknown"
+    },
+    "person_0102_20250523_143148": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:31:48.623820",
+      "last_seen": "2025-05-23T14:31:54.439526",
+      "most_common_age": "0_18"
+    },
+    "person_0103_20250523_143157": {
+      "detection_count": 54,
+      "first_seen": "2025-05-23T14:31:57.216308",
+      "last_seen": "2025-05-23T14:38:58.542389",
+      "most_common_age": "0_18"
+    },
+    "person_0104_20250523_143200": {
+      "detection_count": 6,
+      "first_seen": "2025-05-23T14:32:00.192734",
+      "last_seen": "2025-05-23T14:32:19.061749",
+      "most_common_age": "25_35"
+    },
+    "person_0105_20250523_143209": {
+      "detection_count": 43,
+      "first_seen": "2025-05-23T14:32:09.787660",
+      "last_seen": "2025-05-23T14:36:35.928505",
+      "most_common_age": "0_18"
+    },
+    "person_0106_20250523_143215": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:32:15.958723",
+      "last_seen": "2025-05-23T14:32:15.958723",
+      "most_common_age": "Unknown"
+    },
+    "person_0107_20250523_143219": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:32:19.181126",
+      "last_seen": "2025-05-23T14:32:36.959775",
+      "most_common_age": "25_35"
+    },
+    "person_0108_20250523_143222": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:32:22.384836",
+      "last_seen": "2025-05-23T14:32:37.041973",
+      "most_common_age": "25_35"
+    },
+    "person_0109_20250523_143226": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:32:26.520470",
+      "last_seen": "2025-05-23T14:32:26.520470",
+      "most_common_age": "Unknown"
+    },
+    "person_0110_20250523_143233": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:32:33.588931",
+      "last_seen": "2025-05-23T14:32:33.588931",
+      "most_common_age": "Unknown"
+    },
+    "person_0111_20250523_143240": {
+      "detection_count": 6,
+      "first_seen": "2025-05-23T14:32:40.438741",
+      "last_seen": "2025-05-23T14:32:57.524200",
+      "most_common_age": "25_35"
+    },
+    "person_0112_20250523_143243": {
+      "detection_count": 12,
+      "first_seen": "2025-05-23T14:32:43.741880",
+      "last_seen": "2025-05-23T14:33:45.252352",
+      "most_common_age": "25_35"
+    },
+    "person_0113_20250523_143247": {
+      "detection_count": 6,
+      "first_seen": "2025-05-23T14:32:47.363765",
+      "last_seen": "2025-05-23T14:33:07.241449",
+      "most_common_age": "0_18"
+    },
+    "person_0114_20250523_143257": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:32:57.760411",
+      "last_seen": "2025-05-23T14:32:57.760411",
+      "most_common_age": "Unknown"
+    },
+    "person_0115_20250523_143301": {
+      "detection_count": 11,
+      "first_seen": "2025-05-23T14:33:01.070411",
+      "last_seen": "2025-05-23T14:34:04.348041",
+      "most_common_age": "0_18"
+    },
+    "person_0116_20250523_143310": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:33:10.122185",
+      "last_seen": "2025-05-23T14:33:19.961278",
+      "most_common_age": "25_35"
+    },
+    "person_0117_20250523_143313": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:33:13.235507",
+      "last_seen": "2025-05-23T14:33:13.235507",
+      "most_common_age": "Unknown"
+    },
+    "person_0118_20250523_143316": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:33:16.829457",
+      "last_seen": "2025-05-23T14:33:16.829457",
+      "most_common_age": "Unknown"
+    },
+    "person_0119_20250523_143323": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:33:23.625600",
+      "last_seen": "2025-05-23T14:33:23.625600",
+      "most_common_age": "Unknown"
+    },
+    "person_0120_20250523_143327": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:33:27.115814",
+      "last_seen": "2025-05-23T14:33:30.752724",
+      "most_common_age": "0_18"
+    },
+    "person_0121_20250523_143330": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:33:30.814611",
+      "last_seen": "2025-05-23T14:33:45.500368",
+      "most_common_age": "0_18"
+    },
+    "person_0122_20250523_143337": {
+      "detection_count": 7,
+      "first_seen": "2025-05-23T14:33:37.988127",
+      "last_seen": "2025-05-23T14:34:12.526787",
+      "most_common_age": "0_18"
+    },
+    "person_0123_20250523_143341": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:33:41.770002",
+      "last_seen": "2025-05-23T14:33:41.770002",
+      "most_common_age": "Unknown"
+    },
+    "person_0124_20250523_143349": {
+      "detection_count": 32,
+      "first_seen": "2025-05-23T14:33:49.065267",
+      "last_seen": "2025-05-23T14:38:13.117303",
+      "most_common_age": "25_35"
+    },
+    "person_0125_20250523_143353": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:33:53.124645",
+      "last_seen": "2025-05-23T14:34:00.497487",
+      "most_common_age": "0_18"
+    },
+    "person_0126_20250523_143400": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:34:00.837925",
+      "last_seen": "2025-05-23T14:34:00.837925",
+      "most_common_age": "Unknown"
+    },
+    "person_0127_20250523_143404": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:34:04.678415",
+      "last_seen": "2025-05-23T14:34:12.698254",
+      "most_common_age": "0_18"
+    },
+    "person_0128_20250523_143408": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:34:08.464341",
+      "last_seen": "2025-05-23T14:34:12.646151",
+      "most_common_age": "0_18"
+    },
+    "person_0129_20250523_143412": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:34:12.831418",
+      "last_seen": "2025-05-23T14:34:12.831418",
+      "most_common_age": "Unknown"
+    },
+    "person_0130_20250523_143416": {
+      "detection_count": 59,
+      "first_seen": "2025-05-23T14:34:16.431358",
+      "last_seen": "2025-05-23T14:38:58.410348",
+      "most_common_age": "36_55"
+    },
+    "person_0131_20250523_143420": {
+      "detection_count": 13,
+      "first_seen": "2025-05-23T14:34:20.092685",
+      "last_seen": "2025-05-23T14:38:58.303563",
+      "most_common_age": "25_35"
+    },
+    "person_0132_20250523_143423": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:34:23.842331",
+      "last_seen": "2025-05-23T14:34:27.464131",
+      "most_common_age": "0_18"
+    },
+    "person_0133_20250523_143427": {
+      "detection_count": 6,
+      "first_seen": "2025-05-23T14:34:27.604641",
+      "last_seen": "2025-05-23T14:34:55.671461",
+      "most_common_age": "0_18"
+    },
+    "person_0134_20250523_143431": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:34:31.407250",
+      "last_seen": "2025-05-23T14:34:39.511361",
+      "most_common_age": "0_18"
+    },
+    "person_0135_20250523_143443": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:34:43.423530",
+      "last_seen": "2025-05-23T14:34:59.529102",
+      "most_common_age": "25_35"
+    },
+    "person_0136_20250523_143451": {
+      "detection_count": 10,
+      "first_seen": "2025-05-23T14:34:51.819136",
+      "last_seen": "2025-05-23T14:36:28.497904",
+      "most_common_age": "25_35"
+    },
+    "person_0137_20250523_143459": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:34:59.751185",
+      "last_seen": "2025-05-23T14:34:59.751185",
+      "most_common_age": "Unknown"
+    },
+    "person_0138_20250523_143503": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:35:03.753538",
+      "last_seen": "2025-05-23T14:35:11.886079",
+      "most_common_age": "25_35"
+    },
+    "person_0139_20250523_143508": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:35:08.345669",
+      "last_seen": "2025-05-23T14:35:11.955800",
+      "most_common_age": "0_18"
+    },
+    "person_0140_20250523_143512": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:35:12.365419",
+      "last_seen": "2025-05-23T14:35:12.365419",
+      "most_common_age": "Unknown"
+    },
+    "person_0141_20250523_143516": {
+      "detection_count": 5,
+      "first_seen": "2025-05-23T14:35:16.230235",
+      "last_seen": "2025-05-23T14:35:31.187168",
+      "most_common_age": "0_18"
+    },
+    "person_0142_20250523_143520": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:35:20.056115",
+      "last_seen": "2025-05-23T14:35:23.648159",
+      "most_common_age": "25_35"
+    },
+    "person_0143_20250523_143527": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:35:27.500607",
+      "last_seen": "2025-05-23T14:35:31.248682",
+      "most_common_age": "25_35"
+    },
+    "person_0144_20250523_143534": {
+      "detection_count": 7,
+      "first_seen": "2025-05-23T14:35:34.981709",
+      "last_seen": "2025-05-23T14:36:08.312610",
+      "most_common_age": "36_55"
+    },
+    "person_0145_20250523_143538": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:35:38.902372",
+      "last_seen": "2025-05-23T14:35:42.692755",
+      "most_common_age": "0_18"
+    },
+    "person_0146_20250523_143543": {
+      "detection_count": 4,
+      "first_seen": "2025-05-23T14:35:43.065681",
+      "last_seen": "2025-05-23T14:35:55.627946",
+      "most_common_age": "25_35"
+    },
+    "person_0147_20250523_143546": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:35:46.928247",
+      "last_seen": "2025-05-23T14:35:55.569617",
+      "most_common_age": "0_18"
+    },
+    "person_0148_20250523_143551": {
+      "detection_count": 2,
+      "first_seen": "2025-05-23T14:35:51.378421",
+      "last_seen": "2025-05-23T14:35:56.192324",
+      "most_common_age": "25_35"
+    },
+    "person_0149_20250523_143600": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:36:00.215181",
+      "last_seen": "2025-05-23T14:36:00.215181",
+      "most_common_age": "Unknown"
+    },
+    "person_0150_20250523_143604": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:36:04.458434",
+      "last_seen": "2025-05-23T14:36:04.458434",
+      "most_common_age": "Unknown"
+    },
+    "person_0151_20250523_143608": {
+      "detection_count": 1,
+      "first_seen": "2025-05-23T14:36:08.800073",
+      "last_seen": "2025-05-23T14:36:08.800073",
+      "most_common_age": "Unknown"
+    },
+    "person_0152_20250523_143612": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:36:12.549448",
+      "last_seen": "2025-05-23T14:36:24.309625",
+      "most_common_age": "36_55"
+    },
+    "person_0153_20250523_143616": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:36:16.566248",
+      "last_seen": "2025-05-23T14:36:24.637110",
+      "most_common_age": "0_18"
+    },
+    "person_0154_20250523_143628": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:36:28.664924",
+      "last_seen": "2025-05-23T14:36:35.697150",
+      "most_common_age": "0_18"
+    },
+    "person_0155_20250523_143632": {
+      "detection_count": 32,
+      "first_seen": "2025-05-23T14:36:32.127951",
+      "last_seen": "2025-05-23T14:38:58.483212",
+      "most_common_age": "0_18"
+    },
+    "person_0156_20250523_143639": {
+      "detection_count": 10,
+      "first_seen": "2025-05-23T14:36:39.506833",
+      "last_seen": "2025-05-23T14:37:21.083046",
+      "most_common_age": "0_18"
+    },
+    "person_0157_20250523_143644": {
+      "detection_count": 8,
+      "first_seen": "2025-05-23T14:36:44.131865",
+      "last_seen": "2025-05-23T14:38:22.294516",
+      "most_common_age": "25_35"
+    },
+    "person_0158_20250523_143710": {
+      "detection_count": 3,
+      "first_seen": "2025-05-23T14:37:10.854262",
+      "last_seen": "2025-05-23T14:37:21.567074",
+      "most_common_age": "25_35"
+    },
+    "person_0159_20250523_143726": {
+      "detection_count": 22,
+      "first_seen": "2025-05-23T14:37:26.033255",
+      "last_seen": "2025-05-23T14:38:58.254595",
+      "most_common_age": "0_18"
+    },
+    "person_0160_20250523_143742": {
+      "detection_count": 8,
+      "first_seen": "2025-05-23T14:37:42.885837",
+      "last_seen": "2025-05-23T14:38:13.878549",
+      "most_common_age": "36_55"
+    },
+    "person_0161_20250523_143826": {
+      "detection_count": 8,
+      "first_seen": "2025-05-23T14:38:26.777051",
+      "last_seen": "2025-05-23T14:38:58.347406",
+      "most_common_age": "55_plus"
+    }
+  },
+  "performance": {
+    "avg_processing_time": 3.9846005773544313,
+    "max_processing_time": 5.938821077346802,
+    "min_processing_time": 2.8097879886627197
+  }
+}

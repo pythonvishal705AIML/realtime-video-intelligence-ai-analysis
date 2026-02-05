@@ -1,0 +1,4 @@
+rtsp://xlens:xLens123@122.166.249.94:554/cam/realmonitor?channel=5&subtype=0
+rtsp://xlens:xLens000@182.156.142.54:554/Streaming/channels/1001
+[(404, 182), (531, 186)]
+FINAL ROI LINE (scaled to 640x480) = [(34, 197), (389, 251)]

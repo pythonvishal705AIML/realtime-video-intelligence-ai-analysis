@@ -1,0 +1,39 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Log files
+*.log
+
+# Large model files (too big for GitHub)
+*.pt
+*.caffemodel
+*.prototxt
+
+# Video files
+*.mp4
+*.avi
+*.mov
+
+# CSV data files
+*.csv
+
+# Temporary files
+temp_*/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Camera images
+camera_images/

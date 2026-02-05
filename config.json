@@ -1,0 +1,14 @@
+{
+  "similarity_threshold": 0.6,
+  "alarm_duration": 5,
+  "alarm_enabled": true,
+  "frame_skip": 5,
+  "age_model_path": {
+    "proto": "C:\\Users\\vishal\\PycharmProjects\\ai video analysis\\deploy_age2.prototxt",
+    "model": "C:\\Users\\vishal\\PycharmProjects\\ai video analysis\\age_net.caffemodel"
+  },
+  "detection_confidence": 0.5,
+  "max_face_size": 500,
+  "min_face_size": 30,
+  "save_frame_interval": 30
+}
